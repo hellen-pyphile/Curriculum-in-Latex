@@ -1,23 +1,23 @@
-# 📄 Curriculum-in-Latex
+# Curriculum-in-Latex
 
 Repository dedicated to the version control and compilation of my professional resume built with LaTeX.
 
 ---
 
-## 📌 Quick View
+## Quick View
 
 - 📥 **[View the PDF](/english-ver/resume_en.pdf)**
 
 ---
 
-## 🛠️ Technologies & Tools
+## Technologies & Tools
 
 - **LaTeX** (Compilation engine: `pdflatex` / `xelatex`)
 - **Git & GitHub** (Version control)
 
 ---
 
-## 📁 Repository Structure
+## Repository Structure
 
 ```text
 ├── portuguese-ver/
@@ -27,26 +27,26 @@ Repository dedicated to the version control and compilation of my professional r
 └── README.md           # Repository documentation
 
 ```
-# 📄 Curriculum-in-Latex
+# Curriculum-in-Latex
 
 Repositório dedicado ao versionamento e compilação do meu currículo profissional desenvolvido em LaTeX.
 
 ---
 
-## 📌 Visualização Rápida
+## Visualização Rápida
 
-- 📥 **[Visualizar o PDF](/portuguese-ver/resume_pt.pdf)**
+- **[Visualizar o PDF](/portuguese-ver/resume_pt.pdf)**
 
 ---
 
-## 🛠️ Tecnologias e Ferramentas
+## Tecnologias e Ferramentas
 
 - **LaTeX** (Motor de compilação: `pdflatex` / `xelatex`)
 - **Git & GitHub** (Versionamento e controle de versões)
 
 ---
 
-## 📁 Estrutura do Repositório
+## Estrutura do Repositório
 
 ```text
 ├── curriculo.tex       # Código-fonte principal em LaTeX
